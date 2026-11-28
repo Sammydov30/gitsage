@@ -1,0 +1,39 @@
+[project]
+name = "gitsage"
+version = "1.0.0"
+description = "AI-powered git commit messages, code reviews, and explanations — from your terminal."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Samuel Chuks" }]
+keywords = ["git", "ai", "cli", "commit", "code-review", "llm"]
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.7",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+# This creates the `gitsage` terminal command after installation.
+gitsage = "gitsage.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["gitsage*"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+# An explicit, intentional ruleset: pycodestyle errors + pyflakes + import sorting.
+# Being explicit keeps linting identical on every machine and in CI.
+select = ["E", "F", "I"]
+ignore = ["E501"]  # line length is handled by the formatter, not enforced here
