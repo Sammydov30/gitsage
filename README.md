@@ -1,7 +1,7 @@
 # 🔮 GitSage
 
 [![CI](https://github.com/Sammydov30/gitsage/actions/workflows/ci.yml/badge.svg)](https://github.com/Sammydov30/gitsage/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.9%2B-3776ab)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 **AI-powered git commit messages, code reviews, and explanations — right from your terminal.**

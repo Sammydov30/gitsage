@@ -3,7 +3,7 @@ name = "gitsage"
 version = "1.0.0"
 description = "AI-powered git commit messages, code reviews, and explanations — from your terminal."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Samuel Chuks" }]
 keywords = ["git", "ai", "cli", "commit", "code-review", "llm"]
@@ -29,7 +29,7 @@ build-backend = "setuptools.build_meta"
 include = ["gitsage*"]
 
 [tool.ruff]
-target-version = "py39"
+target-version = "py310"
 line-length = 100
 
 [tool.ruff.lint]
